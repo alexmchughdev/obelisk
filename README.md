@@ -2,7 +2,7 @@
 
 A full-stack document management and sharing platform built in Go. Users can upload, download, and share documents with other users through a web dashboard. Features role-based access control with bcrypt-secured authentication.
 
-Built as a hands-on learning project to develop practical Go skills — covering HTTP server design, authentication, database management, and containerised deployment.
+Built as a hands-on learning project to develop practical Go skills, covering HTTP server design, authentication, database management, and containerised deployment.
 
 ## Features
 
